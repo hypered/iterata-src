@@ -21,4 +21,4 @@ time to time), but the documents on the Belgian Official Journal can change.
 
 This repository contains 211443 legislative texts.
 
-Last updated: 2027-01-01.
+Last updated: 2027-01-02.
